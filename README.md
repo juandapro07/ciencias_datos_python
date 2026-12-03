@@ -41,3 +41,12 @@ Preparar el ambiente de trabajo, comprender el ciclo de vida del dato y evaluar 
 - **Retos:** cobertura del dato (`semana7_reto_a_cobertura.png/.csv`), ciudad × prioridad (`semana7_reto_b_ciudad_prioridad.png/.csv`), antes/después de un gráfico engañoso (`semana7_reto_c_antes_despues.png`) y comparación de escalas (`semana7_comparacion_escalas.png`).
 - **Microinforme y fichas técnicas:** `docs/semana7_microinforme_fichas.md`.
 - **Cautelas:** datos ficticios; la prioridad es una regla didáctica, no un diagnóstico. Los grupos son pequeños (1, 2 y 8 registros), así que los gráficos describen la base apta y no permiten generalizar ni hablar de causas. El gráfico con eje cortado solo es un contraejemplo.
+
+## Semana 8 · Integración y reestructuración de datos
+- **Notebook:** `notebooks/semana_08_integracion_reestructuracion.ipynb` (ejecutar con *Restart & Run All*; solo usa pandas y numpy).
+- **Fuentes:** `data/processed/semana5_seguimiento_transformado.csv` (corte 18/10/2026) y tres CSV simulados del kit en `data/raw/`: `catalogo_fichas_simulado.csv`, `evidencias_simuladas_semana8.csv` y `seguimiento_periodo_b_simulado.csv` (corte 22/11/2026). Ninguna fuente se modifica.
+- **Llaves y relaciones:** catálogo por `ficha` (N:1), evidencias por `documento + ficha` (1:N, agregadas antes de unir 1:1) y periodos apilados con la llave `documento + ficha + periodo`.
+- **Controles:** 19 → 11 aptos; catálogo 11 filas; evidencias 24 recibidas, 1 ID repetido, 1 llave nula, 1 sin pareja y 21 vinculadas; prioridad 8/2/1 sin cambios; 14 filas en dos periodos; 22 filas en formato largo con vuelta a ancho verificada.
+- **Salidas en `data/processed/`:** `seguimiento_con_catalogo.csv`, `auditoria_join_evidencias.csv`, `indicadores_integrados_por_aprendiz.csv`, `seguimiento_dos_periodos.csv`, `notas_formato_largo.csv` y `semana8_reto_c_sesgo_union.csv`.
+- **Documentación en `docs/`:** `metadatos_fuentes.csv`, `diccionario_datos.md`, `bitacora_incidencias_semana8.csv` y `semana8_microinforme.md` (incluye la ficha del conjunto de datos abiertos).
+- **Limitaciones:** datos simulados; solo 2 registros aparecen en los dos periodos, así que no hay trayectoria comparable. El conjunto de datos abiertos consultado (cupos SENA por tipo de población) es agregado y no se une con los registros ficticios.
