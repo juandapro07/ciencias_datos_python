@@ -22,3 +22,13 @@ Preparar el ambiente de trabajo, comprender el ciclo de vida del dato y evaluar 
 - **Mapa Conceptual:** Disponible en `docs/mapa_conceptual.png`.
 - **Análisis de Caso y Diagnóstico:** Desarrollado en el cuaderno `notebooks/semana_01_contexto_ambiente.ipynb`.
 - **Script de Verificación del Ambiente:** Ejecutado en el cuaderno principal.
+
+## Semana 6 · Agrupación, KPI y estadística descriptiva
+- **Notebook:** `notebooks/semana_06_agrupacion_kpi.ipynb` (ejecutar en orden con *Restart & Run All*).
+- **Fuente:** `data/processed/semana5_seguimiento_transformado.csv`, generado por el notebook de la Semana 5. No se modifica.
+- **Fecha de corte de la fuente:** 18/10/2026.
+- **Universo:** 19 filas recibidas (18 documentos distintos) y 11 filas aptas para el análisis. Se excluyen filas con conflicto de identidad, con fecha posterior al corte o sin fecha, documento, promedio de dos notas o asistencia.
+- **Salidas en `outputs/`:** `semana6_agrupacion_programa.csv`, `semana6_crosstab.csv`, `semana6_tabla_dinamica.csv`, `semana6_kpis.csv` y los CSV de los retos (`semana6_reto_a_ciudad.csv`, `semana6_reto_b_ciudad_prioridad.csv`, `semana6_reto_c_kpi_completitud.csv`).
+- **Fichas KPI:** `docs/semana6_fichas_kpi.md`.
+- **Supuestos:** los umbrales de 3.5 (notas) y 80 % (asistencia) son didácticos, no criterios oficiales del SENA. Los datos son ficticios.
+- **Limitación de muestra:** los resultados describen solo las 11 filas aptas. Hay grupos con 1 o 2 registros (por ejemplo, Ciencia de datos con Python tiene 1), así que no se deben comparar ni generalizar a toda la ficha ni usar para evaluar a un aprendiz.

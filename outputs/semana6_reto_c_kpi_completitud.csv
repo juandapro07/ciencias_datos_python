@@ -1,0 +1,2 @@
+﻿kpi,objetivo,formula,valor,unidad,numerador,denominador,universo,fecha_corte,limitacion
+Completitud de notas,Medir que parte de las filas recibidas trae las dos notas,filas con nota_python y nota_datos / filas recibidas * 100,73.6842105263158,% de filas,14,19,19 filas recibidas (CSV S5),2026-10-18,"Cuenta filas, no personas; tener notas no hace apta la fila"

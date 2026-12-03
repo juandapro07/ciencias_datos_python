@@ -1,0 +1,5 @@
+﻿indicador,valor,universo
+Registros preparados,19.0,Todas las filas recibidas
+Registros con identidad en conflicto,2.0,Todas las filas recibidas
+Registros aptos para el análisis,11.0,"Sin conflicto, fecha válida y variables completas"
+Promedio de dos notas (base apta),3.99,Solo registros aptos
