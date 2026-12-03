@@ -50,3 +50,14 @@ Preparar el ambiente de trabajo, comprender el ciclo de vida del dato y evaluar 
 - **Salidas en `data/processed/`:** `seguimiento_con_catalogo.csv`, `auditoria_join_evidencias.csv`, `indicadores_integrados_por_aprendiz.csv`, `seguimiento_dos_periodos.csv`, `notas_formato_largo.csv` y `semana8_reto_c_sesgo_union.csv`.
 - **Documentación en `docs/`:** `metadatos_fuentes.csv`, `diccionario_datos.md`, `bitacora_incidencias_semana8.csv` y `semana8_microinforme.md` (incluye la ficha del conjunto de datos abiertos).
 - **Limitaciones:** datos simulados; solo 2 registros aparecen en los dos periodos, así que no hay trayectoria comparable. El conjunto de datos abiertos consultado (cupos SENA por tipo de población) es agregado y no se une con los registros ficticios.
+
+## Semana 9 · Fechas, series temporales y tendencias
+- **Notebook:** `notebooks/semana_09_series_temporales.ipynb` (ejecutar con *Restart & Run All*; usa pandas, numpy y matplotlib).
+- **Fuentes:** mis salidas de la semana 8 en `data/processed/` (`auditoria_join_evidencias.csv`, 21 eventos con pareja; `indicadores_integrados_por_aprendiz.csv`, 11 registros aptos) y el complemento simulado `data/raw/eventos_complementarios_simulados_semana9.csv` (149 filas). Ninguna fuente se modifica.
+- **Corte:** 22/11/2026. **Unidad:** eventos registrados (no aprendices ni entregas efectivas).
+- **Auditoría de fechas:** 170 filas → 166 válidas; se excluyen 2 fechas imposibles, 1 vacía y 1 posterior al corte (`data/processed/auditoria_fechas_semana9.csv`).
+- **Series:** diaria, semanal (`W-SUN`) y mensual (`MS`) en `data/processed/`; las tres suman 166. Noviembre está incompleto (22 días).
+- **Regla de cambio relevante (didáctica):** |variación| ≥ 40 % y |diferencia| ≥ 5 eventos → 4 semanas marcadas.
+- **Gráficos en `outputs/`:** `serie_semanal_aprendiz.png` (serie semanal con media móvil y semanas marcadas) y `semana9_eventos_por_fuente.png`.
+- **Documentación en `docs/`:** `metadatos_temporales.csv`, `hallazgos_temporales_semana9.csv` y `semana9_microinforme.md`.
+- **Limitaciones:** el pico de la semana del 11/10 coincide con los 14 eventos de la semana 8 que caen en esa semana (efecto de unir fuentes). `fecha_registro` no es la fecha real de entrega. Datos simulados; no se afirman causas.
