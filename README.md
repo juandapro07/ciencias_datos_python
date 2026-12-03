@@ -32,3 +32,12 @@ Preparar el ambiente de trabajo, comprender el ciclo de vida del dato y evaluar 
 - **Fichas KPI:** `docs/semana6_fichas_kpi.md`.
 - **Supuestos:** los umbrales de 3.5 (notas) y 80 % (asistencia) son didácticos, no criterios oficiales del SENA. Los datos son ficticios.
 - **Limitación de muestra:** los resultados describen solo las 11 filas aptas. Hay grupos con 1 o 2 registros (por ejemplo, Ciencia de datos con Python tiene 1), así que no se deben comparar ni generalizar a toda la ficha ni usar para evaluar a un aprendiz.
+## Semana 7 · Visualización y storytelling de datos
+- **Notebook:** `notebooks/semana_07_visualizacion_storytelling.ipynb` (ejecutar con *Restart & Run All*).
+- **Librerías:** pandas, numpy, matplotlib, seaborn y plotly (`python -m pip install matplotlib seaborn plotly`). Las versiones exactas se imprimen en la celda `VERSIONES` del notebook.
+- **Fuente:** `data/processed/semana5_seguimiento_transformado.csv`, sin modificar. **Corte:** 18/10/2026.
+- **Universo:** 19 filas recibidas y 11 aptas, con las mismas reglas de exclusión de la semana 6.
+- **Figuras principales en `outputs/`:** `semana7_matplotlib_prioridades.png` (Matplotlib), `semana7_seaborn_puntos.png` (Seaborn) y `semana7_plotly_ciudad.html` (Plotly, con su tabla accesible `semana7_tabla_accesible_ciudad.csv`).
+- **Retos:** cobertura del dato (`semana7_reto_a_cobertura.png/.csv`), ciudad × prioridad (`semana7_reto_b_ciudad_prioridad.png/.csv`), antes/después de un gráfico engañoso (`semana7_reto_c_antes_despues.png`) y comparación de escalas (`semana7_comparacion_escalas.png`).
+- **Microinforme y fichas técnicas:** `docs/semana7_microinforme_fichas.md`.
+- **Cautelas:** datos ficticios; la prioridad es una regla didáctica, no un diagnóstico. Los grupos son pequeños (1, 2 y 8 registros), así que los gráficos describen la base apta y no permiten generalizar ni hablar de causas. El gráfico con eje cortado solo es un contraejemplo.
